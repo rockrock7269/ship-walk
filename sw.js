@@ -1,6 +1,6 @@
 /* Offline copy: once opened, the app works with no internet. */
-const VERSION = 'shipwalk-single-v1';
-const CORE = ['./', 'index.html', 'upload-c81003b4432d595b.html', 'manifest.webmanifest', 'upload-9aee5bd4930d1d9c.png'];
+const VERSION = 'shipwalk-single-v2';
+const CORE = ['./', 'index.html', 'upload-e7fc868dad48a404.html', 'manifest.webmanifest', 'upload-9aee5bd4930d1d9c.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
