@@ -1,0 +1,1 @@
+{"name": "Ship Walk", "short_name": "Ship Walk", "description": "Turn-by-turn walking directions on a cruise ship's deck plans.", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait", "background_color": "#b4dff1", "theme_color": "#b4dff1", "icons": [{"src": "upload-9aee5bd4930d1d9c.png", "sizes": "180x180", "type": "image/png"}]}
